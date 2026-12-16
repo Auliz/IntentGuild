@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="dark">
 <head>
+<!-- Drafted weekly by the PerfectPull bot. Edit the wording freely before
+     merging. Next week's draft starts over, so lasting design changes belong in
+     src/perfectpull/render/changes_template.html in the bot repo. -->
+<meta name="perfectpull-generated" content="2026-12-16T03:43:49+00:00">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Weekly WoW Changes | Intent Guild | Vek'Nilash US</title>
-<meta name="description" content="Weekly World of Warcraft hotfixes and tuning that matter to Intent's Mythic raiding: raid and boss fixes, class tuning, items and systems, plus test realm news.">
+<meta name="description" content="Weekly World of Warcraft hotfixes and tuning that matter to Intent's Mythic raiding: raid and boss fixes, class tuning, items and systems.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -123,22 +127,21 @@ section.grp{margin-bottom:36px}
 <header class="band hero">
 <div class="wrap">
 <div class="eyebrow">Weekly WoW Changes</div>
-<h1>A quiet tuning week, but your Folio runes just tripled</h1>
-<p class="meta" id="window">Covers live changes from Dec 7 to Dec 15, 2026, plus Season 3 test realm news. Current tier: The Venomous Abyss and The Unbinding of Kith'ix (Season 2, patch 12.1.7).</p>
+<h1>4 hotfixes to check before raid</h1>
+<p class="meta" id="window">Covers live hotfixes from Dec 9 to Dec 16, 2026, from Blizzard's official notes.</p>
 <div class="top">
 <div>
 <div class="big">
-<div class="n">+200%</div>
-<div class="l">Omnium Folio damage and healing runes, live since the Dec 15 reset</div>
-<div class="s">Rune of Empowerment also went from 20% to 50%. Before this, Wowhead saw the Folio as under 1% of damage on end-game fights.</div>
+<div class="n">4</div>
+<div class="l">live changes to raids, classes, items and the Omnium Folio</div>
 </div>
 <div class="mix" id="mix" aria-label="Changes by category"></div>
 </div>
 <ol class="key">
-<li><b>No live boss or class tuning since Dec 8.</b><span>Blizzard's hotfix post shows nothing for The Venomous Abyss, Kith'ix or class balance from Dec 9 to Dec 15. Raid plans from last week still hold.</span></li>
-<li><b>Re-sim Folio runes before your next raid night.</b><span>Six damage and healing runes went up 200%, and a fix on Dec 8 stopped DPS getting fewer Folio procs than tanks and healers.</span></li>
-<li><b>Ula'tek Mythic and Vantus Runes were fixed on Dec 8.</b><span>Blightscale Spawn in Stage 2 can be picked up again after Hardened is removed, and Vantus Runes can be reapplied after the buff drops.</span></li>
-<li><b>Season 3 preview: Mythic Worldcore was tested Dec 10 and 11.</b><span>Test realm tuning buffs Shadow Priest, Resto Shaman, Marksmanship and Balance, and nerfs Havoc, Subtlety and Affliction. These are test realm numbers and can change.</span></li>
+<li><b>Omnium Folio</b><span>Damage and healing runes increased by 200%.</span></li>
+<li><b>Omnium Folio</b><span>Rune of Empowerment&#x27;s effect increased to 50% (was 20%).</span></li>
+<li><b>Omnium Folio</b><span>Fixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent players from completing the quest.</span></li>
+<li><b>Items</b><span>Shadowbound Storybook can no longer be ridden while indoors.</span></li>
 </ol>
 </div>
 </div>
@@ -149,7 +152,6 @@ section.grp{margin-bottom:36px}
 <label for="cls" class="sr">Class</label>
 <select id="cls"></select>
 <div id="cats" role="group" aria-label="Category"></div>
-<div id="stat" role="group" aria-label="Status"></div>
 <span class="count" id="count"></span>
 </div>
 </div>
@@ -162,7 +164,7 @@ section.grp{margin-bottom:36px}
 <div class="wrap">
 <div class="section-title"><h2>Sources</h2></div>
 <ol id="srcs"></ol>
-<p class="note">Left out on purpose: Talebound mode tuning, Feast of Winter Veil, housing and reputation fixes, and WoW: Forever class tuning, since none of them affect current-tier Mythic raiding. Test realm dates marked "about" come from Wowhead's posted-ago times. Last checked Dec 15, 2026 (US Central).</p>
+<p class="note">Left out because they don&#x27;t affect current-tier raiding: Reputation, Talebound, Feast of Winter Veil. Wording is Blizzard&#x27;s own. Last checked Dec 16, 2026.</p>
 </div>
 </section>
 
@@ -191,61 +193,36 @@ section.grp{margin-bottom:36px}
 <script>
 {
 const S=[
-{t:"Blizzard: Hotfixes, Dec 2 to Dec 15, 2026 (official, updated in place)",u:"https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-4-2026"},
-{t:"Wowhead: Omnium Folio damage and healing massively buffed with weekly reset",u:"https://www.wowhead.com/news/omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset-384240"},
-{t:"Wowhead: Patch 12.2 PTR class tuning for December 10th",u:"https://www.wowhead.com/news/patch-12-2-ptr-class-tuning-for-december-10th-buffs-to-balance-druids-and-shadow-384186"},
-{t:"Wowhead: Mage and Warlock nerfs in latest Patch 12.2 PTR class tuning",u:"https://www.wowhead.com/news/mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning-384096"},
-{t:"Icy Veins: Patch 12.2 Worldcore raid testing schedule, Dec 3 to 11 (cites Blizzard's testing post)",u:"https://www.icy-veins.com/wow/news/patch-12-2-worldcore-raid-testing-schedule-december-3-11/"},
-{t:"LFCarry: Midnight season calendar (current tier and Patch 12.2 timing)",u:"https://lfcarry.com/guides/wow-midnight-release-date"}
+{"t":"Blizzard: Hotfixes, Dec 2 to Dec 15, 2026 (official)","u":"https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-15-2026"}
 ];
-const C={all:["All classes","#99A29B"],dk:["Death Knight","#C41E3A"],dh:["Demon Hunter","#A330C9"],druid:["Druid","#FF7C0A"],hunter:["Hunter","#AAD372"],mage:["Mage","#3FC7EB"],priest:["Priest","#FFFFFF"],rogue:["Rogue","#FFF468"],shaman:["Shaman","#0070DD"],warlock:["Warlock","#8788EE"],warrior:["Warrior","#C69B6D"]};
+const C={all:["All classes","#99A29B"],dk:["Death Knight","#C41E3A"],dh:["Demon Hunter","#A330C9"],druid:["Druid","#FF7C0A"],evoker:["Evoker","#33937F"],hunter:["Hunter","#AAD372"],mage:["Mage","#3FC7EB"],monk:["Monk","#00FF98"],paladin:["Paladin","#F48CBA"],priest:["Priest","#FFFFFF"],rogue:["Rogue","#FFF468"],shaman:["Shaman","#0070DD"],warlock:["Warlock","#8788EE"],warrior:["Warrior","#C69B6D"]};
 const G={raid:"Raid and boss",cls:"Class and spec",item:"Items",sys:"Systems (Omnium Folio)"};
 const D=[
-{d:"Dec 15",st:"live",g:"sys",c:"all",a:"Omnium Folio",h:"Damage and healing runes increased by 200%",p:"Wowhead lists Critical Mass, Void-Tainted Shell, Self-Mending, Unleashed Fire, Lingering and Void-Touched Orbs. Blizzard says the base values lost their intended power after the Season 1 to Season 2 item level jump. Live with the weekly reset.",s:[0,1]},
-{d:"Dec 15",st:"live",g:"sys",c:"all",a:"Omnium Folio",h:"Rune of Empowerment raised from 20% to 50%",p:"Raised by less than the damage runes, because Blizzard says stat runes were a bit stronger than intended relative to damage runes in 12.1.",s:[0,1]},
-{d:"Dec 8",st:"live",g:"sys",c:"all",a:"Omnium Folio",h:"DPS no longer get fewer Folio procs than tanks and healers",p:"Fixed an issue where damage dealers received fewer Omnium Folio procs than tanks and healers.",s:[0]},
-{d:"Dec 8",st:"live",g:"sys",c:"all",a:"Omnium Folio",h:"Rune of Critical Mass no longer pulls a second enemy into combat",p:"Fixed Critical Mass sometimes putting a targeted enemy into combat when Rune of Unleashed Fire triggered on another enemy. Worth knowing for trash pulls.",s:[0]},
-{d:"Dec 7",st:"live",g:"sys",c:"all",a:"Omnium Folio",h:"Rune of Unleashed Fire procs more reliably",p:"It now triggers on targets already affected by Rune of Lingering, and failed procs on invalid targets no longer lower its procs per minute.",s:[0]},
-{d:"Dec 7",st:"live",g:"raid",c:"all",a:"Ula'tek (Mythic), The Venomous Abyss",h:"Blightscale Spawn can be picked up again in Stage 2",p:"Fixed with weekly maintenance: Blightscale Spawn could not be picked up after Hardened was removed on Mythic.",s:[0]},
-{d:"Dec 7",st:"live",g:"item",c:"all",a:"Vantus Runes",h:"Vantus Runes can be reapplied after the buff drops",p:"Fixed an issue that stopped players from reapplying a Vantus Rune after losing its buff.",s:[0]},
-{d:"Dec 7",st:"live",g:"cls",c:"hunter",a:"Hunter",h:"Animal Companion now gives the bonus Stable slot",p:"Hunters with the Animal Companion talent now get the bonus pet slot in the Stable.",s:[0]},
-{d:"Dec 10 and 11",st:"ptr",g:"raid",c:"all",a:"The Worldcore (Season 3)",h:"Mythic raid testing for 8 Worldcore bosses",p:"Dec 10: Azhemoth, Keth'rezar, Forgewatcher Eccutus, Vixilath. Dec 11: Gemellus Prime, The Oracle, Echo of Archaedas, Noctinaxx. Xal'atath was not available to test.",s:[4]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"priest",a:"Shadow Priest",h:"All spell and ability damage up 9%",p:"Season 3 test realm tuning.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"shaman",a:"Restoration Shaman",h:"Healing up 10%, set bonuses much stronger",p:"All healing up 10%. Season 3 2-piece damage and healing up 50%. 4-piece healing storage rate and cap up 100%.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"shaman",a:"Enhancement Shaman",h:"Shadowflame Weapon now works with Flametongue talents",p:"Hot Hand and Elemental Weapon now work with Shadowflame Weapon, and Void Flames now deals Shadowflame damage.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"hunter",a:"Marksmanship and Beast Mastery Hunter",h:"Marksmanship damage up 5%, BM Void Nova restored",p:"Marksmanship: all damage up 5%. Beast Mastery: Void Nova damage restored after an earlier bug fix, and 2-piece Void Nova damage up 50%.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"druid",a:"Balance, Feral and Restoration Druid",h:"Balance up 4%, Resto down 4%",p:"Balance: spell damage up 4%, 2-piece Voidfire up 70%, 4-piece bonus 10% to 20% and Astral Power 5 to 6. Feral: 2-piece Void Slash energy per charge 225 to 200. Restoration: healing down 4%, Dream Spark down 15%.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"dh",a:"Havoc Demon Hunter",h:"All damage down 10%, 4-piece beam buffed",p:"All damage down 10%. Season 3 4-piece beam damage up 50% and final strike up 200%.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"rogue",a:"Subtlety and Assassination Rogue",h:"Subtlety damage down 13%",p:"Subtlety: all damage down 13%, and its 2-piece bonus now also covers Ancient Arts apex damage. Assassination: 2-piece Void Wave damage up 20%.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"dk",a:"Frost and Unholy Death Knight",h:"Set bonuses cut for both specs",p:"Frost: 2-piece Killing Streak Strength per stack 1.5% to 0.75%, 4-piece Howling Blast echo 50% to 30%. Unholy: 2-piece Soul Reaper from Putrefy 100% to 50% effectiveness.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"mage",a:"Arcane and Fire Mage",h:"Arcane Barrage up 10%, Fire 2-piece reworked",p:"Arcane: Barrage up 10% and Prismatic Bolt buffed. Fire: 2-piece Void Corrosion accumulation 6% to 20%, but it can no longer crit or gain caster damage bonuses; 4-piece single-target bug fixed.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"warlock",a:"Demonology and Affliction Warlock",h:"Demonology Doom up 100% and Demonbolt up 30%",p:"Demonology: Doom damage to its host up 100%, Demonbolt up 30%. Affliction: fixed a bug where Mystic Vulnerability raised damage taken per Agony stack.",s:[2]},
-{d:"Dec 10",st:"ptr",g:"cls",c:"warrior",a:"Fury Warrior",h:"2-piece no longer over-triggers on cleave Rampage",p:"Fixed the Season 3 2-piece triggering too often when Rampage hits several targets.",s:[2]},
-{d:"About Dec 5",st:"ptr",g:"cls",c:"warlock",a:"Affliction Warlock",h:"Unstable Affliction down 25%, Dark Harvest down 40%",p:"Hellcaller's Blackened Soul down 35% too. Blizzard said Affliction was doing more damage than intended in raid testing.",s:[3]},
-{d:"About Dec 5",st:"ptr",g:"cls",c:"mage",a:"Frost Mage",h:"4-piece Comet damage halved",p:"Season 3 4-piece Comet damage down 50%, and Comets are summoned less often.",s:[3]},
-{d:"About Dec 5",st:"ptr",g:"cls",c:"hunter",a:"Beast Mastery Hunter",h:"4-piece Void Nova now needs Void Claws",p:"Bug fix: Void Nova from the Season 3 4-piece was triggering on every Kill Command.",s:[3]}
+{"d":"Dec 15, 2026","g":"item","c":"all","a":"Items","h":"Shadowbound Storybook can no longer be ridden while indoors.","p":"","s":[0]},
+{"d":"Dec 15, 2026","g":"sys","c":"all","a":"Omnium Folio","h":"Damage and healing runes increased by 200%.","p":"","s":[0]},
+{"d":"Dec 15, 2026","g":"sys","c":"all","a":"Omnium Folio","h":"Rune of Empowerment's effect increased to 50% (was 20%).","p":"Developers’ notes: With the larger jump in item level from Season 1 to Season 2, the base values of the Omnium Folio did not maintain the relative power we expected it to be at in 12.1.7. We are adjusting the base tuning which will also bring up the new Rune of Critical Mass. The stat runes were slightly more powerful than we intended in 12.1 compared to the damage runes so Rune of Empowerment was set at a lower % in 12.1.7. With the damage increase we are bringing up Rune of Empowerment as well but at a smaller amount.","s":[0]},
+{"d":"Dec 9, 2026","g":"sys","c":"all","a":"Omnium Folio","h":"Fixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent players from completing the quest.","p":"","s":[0]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-let st={c:"all",g:"any",s:"any"};
+let st={c:"all",g:"any"};
 try{const v=JSON.parse(localStorage.getItem("intentWowFilters")||"null");if(v)st=Object.assign(st,v)}catch(e){}
 const cls=document.getElementById("cls");
 cls.innerHTML=Object.entries(C).map(([k,v])=>`<option value="${k}">${esc(v[0])}</option>`).join("");
-const catsEl=document.getElementById("cats"),statEl=document.getElementById("stat");
+const catsEl=document.getElementById("cats");
 const cats=[["any","All"],...Object.entries(G)];
-const stats=[["any","Live and test"],["live","Live"],["ptr","Test realm"]];
 const chips=(arr,key)=>arr.map(([k,l])=>`<button class="chip" type="button" data-k="${key}" data-v="${k}" aria-pressed="false">${esc(l)}</button>`).join(" ");
-catsEl.innerHTML=chips(cats,"g");statEl.innerHTML=chips(stats,"s");
+catsEl.innerHTML=chips(cats,"g");
 document.getElementById("srcs").innerHTML=S.map(x=>`<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join("");
 const mix=document.getElementById("mix");
-const max=Math.max(...Object.keys(G).map(g=>D.filter(x=>x.g===g).length));
-mix.innerHTML=Object.entries(G).map(([g,l])=>{const lv=D.filter(x=>x.g===g&&x.st==="live").length,pt=D.filter(x=>x.g===g&&x.st==="ptr").length;return `<div class="row"><span>${esc(l.replace(" (Omnium Folio)",""))}</span><div class="bar"><i class="lv" style="width:${lv/max*100}%"></i><i class="pt" style="width:${pt/max*100}%"></i></div><span>${lv+pt}</span></div>`}).join("")+`<div class="legend"><em style="background:var(--acc)"></em>Live<em style="background:var(--warn)"></em>Test realm (Season 3)</div>`;
+const max=Math.max(1,...Object.keys(G).map(g=>D.filter(x=>x.g===g).length));
+mix.innerHTML=Object.entries(G).map(([g,l])=>{const n=D.filter(x=>x.g===g).length;return `<div class="row"><span>${esc(l.replace(" (Omnium Folio)",""))}</span><div class="bar"><i class="lv" style="width:${n/max*100}%"></i></div><span>${n}</span></div>`}).join("");
 function render(){
-if(!C[st.c])st.c="all";
+if(!C[st.c])st.c="all";if(!G[st.g])st.g="any";
 cls.value=st.c;
 document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(st[b.dataset.k]===b.dataset.v)));
-const rows=D.filter(x=>(st.c==="all"||x.c===st.c||x.c==="all")&&(st.g==="any"||x.g===st.g)&&(st.s==="any"||x.st===st.s));
+const rows=D.filter(x=>(st.c==="all"||x.c===st.c||x.c==="all")&&(st.g==="any"||x.g===st.g));
 document.getElementById("count").textContent=`${rows.length} of ${D.length} changes`;
-const out=Object.entries(G).map(([g,l])=>{const r=rows.filter(x=>x.g===g);if(!r.length)return"";return `<section class="grp"><div class="section-title"><h2>${esc(l)}</h2></div><div class="list">${r.map(x=>`<article class="it"><div class="h"><span class="tag ${x.st}">${x.st==="live"?"Live":"Test realm"}</span><span>${esc(x.d)}, 2026</span><span><i class="dot" style="background:${C[x.c][1]}"></i>${esc(x.a)}</span></div><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p><div class="src">Source: ${x.s.map(i=>`<a href="${esc(S[i].u)}" target="_blank" rel="noopener">${esc(S[i].t.split(":")[0])}</a>`).join(", ")}</div></article>`).join("")}</div></section>`}).join("");
+const out=Object.entries(G).map(([g,l])=>{const r=rows.filter(x=>x.g===g);if(!r.length)return"";return `<section class="grp"><div class="section-title"><h2>${esc(l)}</h2></div><div class="list">${r.map(x=>`<article class="it"><div class="h"><span class="tag live">Live</span><span>${esc(x.d)}</span><span><i class="dot" style="background:${C[x.c][1]}"></i>${esc(x.a)}</span></div><h3>${esc(x.h)}</h3>${x.p?`<p>${esc(x.p)}</p>`:""}<div class="src">Source: ${x.s.map(i=>`<a href="${esc(S[i].u)}" target="_blank" rel="noopener">${esc(S[i].t.split(":")[0])}</a>`).join(", ")}</div></article>`).join("")}</div></section>`}).join("");
 document.getElementById("groups").innerHTML=out||'<p class="empty">No changes match these filters this week.</p>';
 try{localStorage.setItem("intentWowFilters",JSON.stringify(st))}catch(e){}
 }
