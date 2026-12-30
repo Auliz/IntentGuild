@@ -127,18 +127,20 @@ section.grp{margin-bottom:36px}
 <header class="band hero">
 <div class="wrap">
 <div class="eyebrow">Weekly WoW Changes</div>
-<h1>No raid, class or gear hotfixes this week</h1>
-<p class="meta" id="window">Covers live hotfixes from Dec 23 to Dec 30, 2026, from Blizzard's official notes.</p>
+<h1>Two item fixes, and no raid or class hotfixes since Dec 21</h1>
+<p class="meta" id="window">Covers live hotfixes from Dec 16 to Dec 30, 2026, from Blizzard's official notes.</p>
 <div class="top">
 <div>
 <div class="big">
-<div class="n">0</div>
+<div class="n">2</div>
 <div class="l">live changes to raids, classes, items and the Omnium Folio</div>
 </div>
 <div class="mix" id="mix" aria-label="Changes by category"></div>
 </div>
 <ol class="key">
-<li><b>Nothing to re-plan.</b><span>Blizzard's notes list no raid, class, item or Omnium Folio hotfixes for these dates.</span></li>
+<li><b>No raid, class or Omnium Folio hotfixes.</b><span>Blizzard's notes list nothing for The Venomous Abyss, Kith'ix or class balance from Dec 16 to Dec 30. Raid plans still hold.</span></li>
+<li><b>Traveling Raven Voidcaches no longer blocked by the weekly cap.</b><span>Fixed Dec 21 with weekly maintenance. Anyone who opened an affected cache gets a replacement in the mail.</span></li>
+<li><b>Traveling Raven gear now works at the Matrix Catalyst.</b><span>Fixed Dec 21, including gear that was affected before.</span></li>
 </ol>
 </div>
 </div>
@@ -161,7 +163,7 @@ section.grp{margin-bottom:36px}
 <div class="wrap">
 <div class="section-title"><h2>Sources</h2></div>
 <ol id="srcs"></ol>
-<p class="note">Wording is Blizzard&#x27;s own. Last checked Dec 30, 2026.</p>
+<p class="note">Left out because they don&#x27;t affect current-tier raiding: Housing, Talebound. Last checked Dec 30, 2026.</p>
 </div>
 </section>
 
@@ -195,7 +197,8 @@ const S=[
 const C={all:["All classes","#99A29B"],dk:["Death Knight","#C41E3A"],dh:["Demon Hunter","#A330C9"],druid:["Druid","#FF7C0A"],evoker:["Evoker","#33937F"],hunter:["Hunter","#AAD372"],mage:["Mage","#3FC7EB"],monk:["Monk","#00FF98"],paladin:["Paladin","#F48CBA"],priest:["Priest","#FFFFFF"],rogue:["Rogue","#FFF468"],shaman:["Shaman","#0070DD"],warlock:["Warlock","#8788EE"],warrior:["Warrior","#C69B6D"]};
 const G={raid:"Raid and boss",cls:"Class and spec",item:"Items",sys:"Systems (Omnium Folio)"};
 const D=[
-
+{"d":"Dec 21, 2026","g":"item","c":"all","a":"Traveling Raven","h":"Nebulous Voidcaches can be looted at the weekly Voidcore cap","p":"Nebulous Voidcaches obtained from the Traveling Raven can now be looted even when players have reached their weekly Nebulous Voidcore cap. Players who previously opened an affected cache will receive a new Warbound cache containing an uncapped Nebulous Voidcore, mailed to the first character they log into following the weekly reset. Any caches currently held by players will no longer count toward their weekly cap after the reset. With weekly maintenance.","s":[0]},
+{"d":"Dec 21, 2026","g":"item","c":"all","a":"Traveling Raven","h":"Traveling Raven gear can be converted at the Matrix Catalyst","p":"Fixed an issue where gear from boxes purchased from the Traveling Raven could not be converted at the Matrix Catalyst. Players can now convert previously affected gear.","s":[0]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 let st={c:"all",g:"any"};
